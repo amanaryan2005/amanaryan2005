@@ -28,10 +28,10 @@
 ### 💡 What I Do
 
 - 🔧 **Backend Engineering**: scalable APIs and microservices with FastAPI and Go
-- 🤖 **AI Engineering**: agents, RAG, and LLM orchestration (Claude, OpenAI)
-- ☁️ **Cloud Infrastructure**: Docker, Kubernetes, AWS
+- 🤖 **AI Engineering**: agents, RAG, and LLM orchestration
+- ☁️ **Cloud Infrastructure**: Docker, Kubernetes, AWS, and Terraform
 - 📦 **Distributed Systems**: event-driven, low-latency architectures
-- 📊 **Product Management**: roadmaps, user-centric design, product-led growth
+- 📊 **Product Management**: roadmaps, user-centric design, and product-led growth
 
     </td>
     <td width="50%" valign="top">
@@ -40,7 +40,7 @@
 
 - 🧠 Advanced RAG and vector databases
 - 🔗 LangChain and LlamaIndex
-- 🦾 Claude (Anthropic) integrations
+- 🦾 LLM integrations and agentic workflows
 - 📱 React Native and NativeWind
 - ⚡ Go and Kubernetes
 - 🏗️ System design and product strategy
@@ -50,6 +50,56 @@
 </table>
 
 </div>
+
+---
+
+## 💼 Experience
+
+### AI Software Engineer Intern — Reasoned Trading
+**June 2026 – Present · Remote**
+
+- Collaborated on a trading platform, building responsive interfaces with React and TypeScript alongside a Go microservices backend.
+- Implemented Go and PostgreSQL services for order management and trade execution.
+- Contributed to API design, observability, and error handling across services.
+
+### Frontend Engineer Intern — Yovarc
+**June 2025 – August 2025 · Remote**
+
+- Built full-stack web applications using MongoDB, Express.js, React, and Node.js.
+- Developed responsive React interfaces and integrated REST APIs.
+- Designed database schemas and implemented CRUD operations.
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 Job Application Agent
+**Python · CrewAI · GPT-4o-mini**
+
+A multi-agent CLI tool that creates tailored job application materials from job descriptions and candidate profiles.
+
+- Uses specialized agents to analyze job postings and align candidate experience with role requirements.
+- Generates tailored cover letters, impact-driven resume bullets, and interview preparation guides.
+- Supports sample runs and custom text-file inputs.
+
+### 🌐 Vernacular AI Platform
+**React · TypeScript · Vite · Tailwind CSS · Shadcn UI · Google Generative AI**
+
+A multilingual AI web application that lets users interact with language models in their preferred language.
+
+- Built a responsive conversational interface with React, Radix UI, and Shadcn UI.
+- Integrated the Google Generative AI API with loading feedback and error handling.
+- Used Zustand for state management and deployed the app on Vercel.
+
+### 🛡️ DevSecOps Multi-Agent AI Copilot
+**Python · FastAPI · LangGraph · Celery · Redis · Qdrant · Docker · Terraform**
+
+An event-driven code-review platform that runs automated security and policy checks on GitHub pull-request diffs.
+
+- Processes GitHub pull-request webhooks asynchronously using FastAPI, Celery, and Redis.
+- Uses LangGraph to coordinate parallel security-audit and policy-compliance checks.
+- Uses Qdrant retrieval to provide organizational coding guidelines as review context.
+- Containerized with Docker Compose, with Terraform infrastructure for AWS ECS/ECR deployments.
 
 ---
 
@@ -142,6 +192,16 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=amanaryan2005&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=F59E0B" width="100%" alt="Contribution activity graph"/>
 
 </div>
+
+---
+
+## 🏅 Certifications
+
+- OCI DevOps Professional (1Z0-1109-25)
+- Product Management
+- Product-Led Growth
+- Business Analyst Foundation
+- MySQL Database Administrator
 
 ---
 
